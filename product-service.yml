@@ -11,6 +11,15 @@ spring:
       username: root
       password: password
       authentication-database: admin
+app:
+  maintenance:
+    message: "Sistema operativo - Version 1.0"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "refresh, health"
 
 server:
   port: 8080
